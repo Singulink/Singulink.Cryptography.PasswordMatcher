@@ -3,10 +3,13 @@
 [![Chat on Discord](https://img.shields.io/discord/906246067773923490)](https://discord.gg/EkQhJFsBu6)
 [![View nuget packages](https://img.shields.io/nuget/v/Singulink.Cryptography.PasswordMatcher.svg)](https://www.nuget.org/packages/Singulink.Cryptography.PasswordMatcher/)
 [![Build and Test](https://github.com/Singulink/Singulink.Cryptography.PasswordMatcher/workflows/build%20and%20test/badge.svg)](https://github.com/Singulink/Singulink.Cryptography.PasswordMatcher/actions?query=workflow%3A%22build+and+test%22)
+[![View documentation](https://img.shields.io/badge/View-Documentation-blue)](https://www.singulink.com/Docs/Singulink.Cryptography.PasswordMatcher/)
 
 **Password Matcher** works like a dictionary attack password generator in reverse: instead of generating candidate passwords, it recognizes them. A composable matcher grammar checks whether a password is built entirely from the words, phrases and decorations that dictionary attacks combine. That includes contextual values such as your application or service name and the user's name, email address and company.
 
 It detects passwords that are vulnerable to simple dynamic dictionary attacks, and you do not have to maintain a specialized password dictionary for it. That makes it easy to follow the latest [NIST password guidelines](https://pages.nist.gov/800-63-4/sp800-63b/passwords/) and give users wide latitude in choosing their passwords while still protecting them.
+
+**Documentation**: guides, examples and the fully documented API are on the [project documentation site](https://www.singulink.com/Docs/Singulink.Cryptography.PasswordMatcher/).
 
 ### About Singulink
 

@@ -1,5 +1,3 @@
-<div class="article">
-
 # Writing Custom Matchers
 
 The factory methods cover words, sequences, alternatives, permutations, keyboard runs, digits and repeated characters. When a pattern needs something else, such as a large word list or a structure the built-in matchers cannot express, write a matcher of your own. This guide covers the two base classes, the match context they work with, and how to test a matcher.
@@ -143,5 +141,3 @@ Continue with these related articles:
 - [Adding Words and Patterns](customizing-patterns.md) - Plugging a custom matcher into the patterns.
 - [How Matching Works](../concepts/how-matching-works.md) - Normalization, ordering, caching and the rules every matcher follows.
 - [Explaining a Rejection](match-results.md) - How the items a matcher creates are reported.
-
-</div>

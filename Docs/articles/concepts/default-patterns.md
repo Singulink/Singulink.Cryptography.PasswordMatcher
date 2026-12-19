@@ -1,5 +1,3 @@
-<div class="article">
-
 # Default Patterns
 
 <xref:Singulink.Cryptography.PasswordMatchersProvider.Default> matches passwords against ten sentence-like patterns built from curated lists of the words that appear most often in passwords, plus a catch-all pattern for short combinations of those words. This article lists the patterns, the word lists, and the decorations that can surround them, so that you know exactly what the default check rejects.
@@ -133,5 +131,3 @@ These articles cover the related topics in more depth:
 - [Adding Words and Patterns](../guides/customizing-patterns.md) - Adding words and patterns, or replacing the provider.
 - [How Matching Works](how-matching-works.md) - Substitutions, repeats, separators and ordering.
 - [What It Catches and What It Doesn't](threat-model.md) - What these patterns do and do not protect against.
-
-</div>

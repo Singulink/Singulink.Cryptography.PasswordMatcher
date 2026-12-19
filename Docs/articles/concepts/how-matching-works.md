@@ -1,5 +1,3 @@
-<div class="article">
-
 # How Matching Works
 
 Password Matcher is a small grammar engine: the patterns are a grammar, the password is the input, and a match is a parse that consumes the whole input. This article explains what happens inside a check, from normalizing the password to choosing which match is reported, and why the engine stays fast on adversarial input.
@@ -143,5 +141,3 @@ These articles cover the related topics in more depth:
 - [Default Patterns](default-patterns.md) - The grammar the default provider runs.
 - [Writing Custom Matchers](../guides/custom-matchers.md) - The contract a matcher implements.
 - [What It Catches and What It Doesn't](threat-model.md) - What the full consumption rule means for false positives and negatives.
-
-</div>

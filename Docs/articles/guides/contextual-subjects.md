@@ -1,5 +1,3 @@
-<div class="article">
-
 # Contextual Subjects
 
 A contextual subject is a value specific to the user or your application that a password should not be built from: the user's name, their email address, your product name, your website. This guide covers the subject types, how a subject value is turned into a matcher, and how to change the rules.
@@ -182,5 +180,3 @@ Continue with these related articles:
 - [Explaining a Rejection](match-results.md) - How contextual matches are reported.
 - [Adding Words and Patterns](customizing-patterns.md) - Adding words of your own, and changing the patterns subjects appear in.
 - [Default Patterns](../concepts/default-patterns.md) - Where a subject can appear in a matched password.
-
-</div>

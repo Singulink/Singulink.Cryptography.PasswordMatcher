@@ -1,5 +1,3 @@
-<div class="article">
-
 # Matcher Building Blocks
 
 The static factory methods on <xref:Singulink.Cryptography.PasswordMatcher> create every kind of matcher, and the default patterns are built from nothing else. This page is the reference for composing patterns of your own: what each method matches, the rules for combining them, and the predefined word lists you can reuse.
@@ -291,5 +289,3 @@ Continue with these related articles:
 - [Adding Words and Patterns](customizing-patterns.md) - Putting a pattern built from these blocks into the check.
 - [Writing Custom Matchers](custom-matchers.md) - When the building blocks are not enough.
 - [Default Patterns](../concepts/default-patterns.md) - The words in each list and the patterns they are combined in.
-
-</div>

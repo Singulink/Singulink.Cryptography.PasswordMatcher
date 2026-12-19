@@ -1,5 +1,3 @@
-<div class="article">
-
 # Getting Started
 
 This guide walks through checking a password in a few minutes: evaluating it against the default patterns, telling the evaluator about the user and your application, and showing the user why a password was rejected. Each section points to the in-depth guide for that area.
@@ -107,5 +105,3 @@ Continue with these related articles:
 - [Contextual Subjects](contextual-subjects.md) - Subject types, how values are turned into matchers, and customizing the splitting rules.
 - [Explaining a Rejection](match-results.md) - Everything a match tells you and how to present it.
 - [Adding Words and Patterns](customizing-patterns.md) - Adding words and patterns of your own.
-
-</div>

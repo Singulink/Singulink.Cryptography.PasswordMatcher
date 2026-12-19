@@ -1,5 +1,3 @@
-<div class="article">
-
 # Explaining a Rejection
 
 A successful check returns a <xref:Singulink.Cryptography.PasswordMatch> that describes exactly what the password was built from. This guide covers what the match contains, what each match type means, and how to turn a match into a message the user can act on.
@@ -112,5 +110,3 @@ Continue with these related articles:
 - [Password Policy Integration](password-policy.md) - Where the message fits in a complete password check.
 - [Contextual Subjects](contextual-subjects.md) - Where contextual items come from.
 - [How Matching Works](../concepts/how-matching-works.md) - Why the first match found is the one reported.
-
-</div>

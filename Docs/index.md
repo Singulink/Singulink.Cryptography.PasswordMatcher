@@ -1,5 +1,3 @@
-<div class="article">
-
 # Singulink.Cryptography.PasswordMatcher
 
 **Password Matcher** works like a dictionary attack password generator in reverse: instead of generating candidate passwords, it recognizes them. A composable matcher grammar checks whether a password is built entirely from the words, phrases and decorations that dictionary attacks combine. That includes contextual values such as your application or service name and the user's name, email address and company.
@@ -39,5 +37,3 @@ Here are some additional links to get you started:
 - [API Documentation](api/Singulink.Cryptography.yml) - Browse the fully documented API here.
 - [Chat on Discord](https://discord.gg/EkQhJFsBu6) - Have questions or want to discuss the library? This is the place for all Singulink project discussions.
 - [GitHub Repo](https://github.com/Singulink/Singulink.Cryptography.PasswordMatcher) - File issues, contribute pull requests or check out the code for yourself!
-
-</div>

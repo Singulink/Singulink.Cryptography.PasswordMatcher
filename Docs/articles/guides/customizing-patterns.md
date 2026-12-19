@@ -1,5 +1,3 @@
-<div class="article">
-
 # Adding Words and Patterns
 
 The default patterns cover the most common password structures, but every application has words of its own worth blocking, and some have structures of their own. There are two levels of change:
@@ -117,5 +115,3 @@ Continue with these related articles:
 - [Matcher Building Blocks](building-blocks.md) - The factory methods, the composition rules and the predefined word lists.
 - [Writing Custom Matchers](custom-matchers.md) - When the building blocks are not enough, write a matcher of your own.
 - [Default Patterns](../concepts/default-patterns.md) - The complete word lists, the decorations and the default patterns.
-
-</div>

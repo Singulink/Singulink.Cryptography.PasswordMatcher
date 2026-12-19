@@ -1,5 +1,3 @@
-<div class="article">
-
 # What It Catches and What It Doesn't
 
 Password Matcher targets one specific attack and is deliberately conservative about everything else. This article describes the attack it defends against, what it catches and what it leaves to other checks, and the kinds of false positives and negatives to expect.
@@ -72,5 +70,3 @@ These articles cover the related topics in more depth:
 - [Password Policy Integration](../guides/password-policy.md) - Combining the check with a leaked password database and rate limiting.
 - [Default Patterns](default-patterns.md) - Exactly which words and structures are matched.
 - [Adding Words and Patterns](../guides/customizing-patterns.md) - Extending the lists for your application.
-
-</div>

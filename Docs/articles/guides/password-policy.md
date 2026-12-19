@@ -1,5 +1,3 @@
-<div class="article">
-
 # Password Policy Integration
 
 Password Matcher answers one question: is this password built entirely from words an attacker would try first? A complete password policy needs a few more pieces. This guide shows where the check fits alongside length rules, a leaked password database and rate limiting, and how to host the evaluator in an application.
@@ -161,5 +159,3 @@ Continue with these related articles:
 - [What It Catches and What It Doesn't](../concepts/threat-model.md) - What the matcher catches, what it leaves to the leaked password database, and the false positives to expect.
 - [Explaining a Rejection](match-results.md) - Wording the rejection message.
 - [Adding Words and Patterns](customizing-patterns.md) - Adding your product names and other words.
-
-</div>
